@@ -20,9 +20,9 @@ The third argument is the _scale_. What do I mean with scale? When you leave you
 
 The last argument is the _title_ of the window.
 
-<br />
-
 When you run the code a window will be opened. The grey background indicates that the Engine isn't running.
+
+
 
 ## Initialize the Engine
 Now that we have our window it's time to start using the Engine.
