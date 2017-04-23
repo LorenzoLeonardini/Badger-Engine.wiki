@@ -24,3 +24,7 @@ Navigate to where you downloaded the library and open it
 ### Step Four
 
 Click Apply and OK. Now you can access to all the classes in the engine :)
+
+
+
+<div align="right">Next Guide: <a href="Getting-Started">Getting-Started</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
