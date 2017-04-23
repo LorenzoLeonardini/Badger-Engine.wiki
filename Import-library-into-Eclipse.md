@@ -18,7 +18,7 @@ Open the _Libraries_ tab and click _Add External JARs..._
 
 <div align="center"><img src="http://lorenzoleonardini.altervista.org/github/Badger-Engine/eclipseTutorial/stepThree.png"></div>
 
-Navigate to where you downloaded the library and open it
+Navigate where you downloaded the library and open it
 
 
 ### Step Four
