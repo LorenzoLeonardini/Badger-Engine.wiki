@@ -1,0 +1,1 @@
+After you created your Eclipse project you have to import this library in it. Here I'll explain you how to do that.

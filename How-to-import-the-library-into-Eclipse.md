@@ -1,1 +1,0 @@
-# How to import the library into Eclipse
