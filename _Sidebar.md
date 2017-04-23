@@ -1,3 +1,3 @@
 # Menu
-## First Approach
+### First Approach
 - [**Getting Started**](Getting-Started)
