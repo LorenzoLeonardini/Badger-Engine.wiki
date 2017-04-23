@@ -50,8 +50,6 @@ engine.update(new UpdateCallback()
 });
 ```
 
-<br />
-
 In the next part of the "tutorial" we'll see how to create [Objects](PhysicsObject).
 
 <br />
