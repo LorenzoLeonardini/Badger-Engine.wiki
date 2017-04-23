@@ -27,4 +27,4 @@ Click Apply and OK. Now you can access to all the classes in the engine :)
 
 
 
-<div align="right">Next Guide: <a href="Getting-Started">Getting-Started</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
+<div align="right">Next Guide: <a href="Getting-Started">Getting-Started</a></div>
