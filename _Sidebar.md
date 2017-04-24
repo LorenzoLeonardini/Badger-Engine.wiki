@@ -3,7 +3,7 @@
 - [**Import library into Eclipse**](Import-library-into-Eclipse)
 - [**Getting Started**](Getting-Started)
     - [Creating Objects](Creating-Objects)
-### Documentation
+### Docs
 - **Engine**
     - [**Engine**](Engine)
         1. [Engine2D](Engine2D)
