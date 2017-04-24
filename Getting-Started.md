@@ -54,4 +54,4 @@ In the next part of the "tutorial" we'll see how to create [Objects](PhysicsObje
 
 <br />
 
-<div align="right"><strong>Next Guide: <a href="Creating-Objects">Creating Objects</a></strong></div>
+<table border="0"><tr><td width="1000px"><strong>Previous Guide: <a href="Import-library-into-Eclipse">Import library into Eclipse</a></strong></td><td width="1000px"><div align="right"><strong>Next Guide: <a href="Creating-Objects">Creating Objects</a></strong></div></tr></table>
