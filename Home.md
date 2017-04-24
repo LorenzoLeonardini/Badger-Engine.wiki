@@ -6,4 +6,4 @@ This wiki will contain everything you need to start using this engine in your pr
 The content is divided into:
 - [**How to import the library into Eclipse**](Import-library-into-Eclipse)
 - [**Getting started**](Getting-Started)
-- [**Full Documentation**](Documentation)
+- [**Docs**](Docs)
