@@ -1,5 +1,7 @@
 After you created your Eclipse project you have to import this library in it. Here I'll explain you how to do that.
 
+Start downloading the library jar from the [releases page](https://github.com/LorenzoLeonardini/Badger-Engine/releases).
+
 ### Step One
 
 <div align="center"><img src="http://lorenzoleonardini.altervista.org/github/Badger-Engine/eclipseTutorial/stepOne.png"></div>
