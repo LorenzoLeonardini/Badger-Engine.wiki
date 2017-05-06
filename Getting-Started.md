@@ -40,10 +40,10 @@ Every second the [Engine](Engine) will log the FPS and the number of [Objects](P
 Now let's see how to tell our engine what to do every frame. We need to use the `update` method. This method accept as argument an [UpdateCallback](UpdateCallback) object. Let's see how to use that.
 
 ```java
-engine.update(new UpdateCallback()
+engine.loop(new UpdateCallback()
 {
 	@Override
-	public void update()
+	public void loop()
 	{
 		//Code to execute
 	}
