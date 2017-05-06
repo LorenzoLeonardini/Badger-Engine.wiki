@@ -33,10 +33,10 @@ Because the object is automatically added to the scene, when we will run the cod
 Engine2D engine = new Engine2D();
 engine.createWindow(900, 900 / 16 * 9, 1, "Hello");
 
-engine.update(new UpdateCallback()
+engine.loop(new Loop()
 {
 	@Override
-	public void update()
+	public void loop()
 	{
 	}
 });
@@ -56,7 +56,7 @@ c.fill(Color.green);
 c.stroke(Color.yellow);
 ```
 
-Now let's create a lot of objects falling down. Because putting the code below directly into the [UpdateCallback](UpdateCallback) would be too exaggerated, I'll add
+Now let's create a lot of objects falling down. Because putting the code below directly into the [Loop](Loop) would be too exaggerated, I'll add
 
 ```java
 if(r.nextInt(100) > 5) return;
@@ -84,10 +84,10 @@ engine.createWindow(900, 900 / 16 * 9, 1, "Hello");
 		
 Random r = new Random();
 
-engine.update(new UpdateCallback()
+engine.loop(new Loop()
 {
 	@Override
-	public void update()
+	public void loop()
 	{
 		if(r.nextInt(100) > 5) return;
 		Circle c = new Circle(20);
