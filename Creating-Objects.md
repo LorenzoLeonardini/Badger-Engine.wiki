@@ -11,14 +11,14 @@ The third is an [ObjectRender](ObjectRender) object. Because ObjectRender is abs
 The last argument is a [Material](Material) object.
 
 
-So first we need to create an [ObjectRender](ObjectRender) (in my case a [Circle](Circle), specifying its radius) and a [Material](Material), specifying a density (for now keep that to 1).
+So first we need to create an [ObjectRender](ObjectRender) (in my case a [Circle](Circle), specifying its radius) and a [Material](Material) (material will be needed to set the bounciness).
 
 Because I want my circle to have a stroke of 1 pixel, I also set that using `strokeWeight`.
 
 ```java
 Circle c = new Circle(20);
 c.strokeWeight(1);
-Material material = new Material(1);
+Material material = new Material();
 ```
 
 Now I can finally create my [PhysicsObject](PhysicsObject).
@@ -43,7 +43,7 @@ engine.loop(new Loop()
 
 Circle c = new Circle(20);
 c.strokeWeight(1);
-Material material = new Material(1);
+Material material = new Material();
 PhysicsObject obj = new PhysicsObject(450, 100, c, material);
 
 engine.start();
@@ -94,7 +94,7 @@ engine.loop(new Loop()
 		c.fill(Color.green);
 		c.stroke(Color.yellow);
 		c.strokeWeight(1);
-		Material material = new Material(1);
+		Material material = new Material();
 		PhysicsObject obj = new PhysicsObject(450, 100, c, material);
 		obj.applyForce(Vector2D.randomVector(100));
 	}
